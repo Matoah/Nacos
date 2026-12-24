@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# 构建产物
+target/
+build/
+DerivedData/
+*.xcarchive
+
+# Rust
+rust/target/

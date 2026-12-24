@@ -1,0 +1,4 @@
+JAVA_VERSION="1.8.0_514"
+OS_ARCH="aarch64"
+OS_NAME="Darwin"
+SOURCE="zulu8.98.0.201-ca-jre8.0.514-macosx_aarch64"
